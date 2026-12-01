@@ -1,0 +1,17 @@
+aws_access_key: ''
+aws_secret: ''
+queue_size: 100
+update_interval: 30
+rate_limit_sleep: 10
+slack_webhook: ''
+
+# Optional domain filter overrides (values shown are the defaults). See README.
+#filters:
+#  skip_wildcards: true      # ignore *.example.com names
+#  skip_idn: true            # ignore internationalized xn--... names
+#  max_hyphens: 3            # reject names containing more hyphens than this
+#  max_dots: 3               # reject names containing more dots than this
+#  exclude_substrings:       # reject names containing any of these substrings
+#    - cloudflaressl
+#  exclude_regex: []         # reject names matching any of these regexes
+#  include_regex: []         # if non-empty, ONLY names matching at least one regex are processed
